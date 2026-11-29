@@ -1617,7 +1617,7 @@ dependencies = [
 
 [[package]]
 name = "glint"
-version = "1.3.4"
+version = "2.0.0"
 dependencies = [
  "app-update",
  "chrono",
@@ -1653,7 +1653,7 @@ dependencies = [
 
 [[package]]
 name = "glint-core"
-version = "1.3.4"
+version = "2.0.0"
 dependencies = [
  "chrono",
  "memchr",
@@ -1665,7 +1665,7 @@ dependencies = [
 
 [[package]]
 name = "glint-indexer"
-version = "1.3.4"
+version = "2.0.0"
 dependencies = [
  "glint-core",
  "parking_lot",
