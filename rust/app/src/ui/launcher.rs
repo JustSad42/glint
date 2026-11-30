@@ -1363,6 +1363,7 @@ impl Launcher {
             Some("web") => "Web search",
             Some("path") => "Browse",
             Some("clip") => "Clipboard",
+            Some("shots") => "Screenshots",
             Some("biggest") => "Disk usage",
             Some("tabs") => "Open tabs",
             Some("bookmarks") => "Bookmarks",

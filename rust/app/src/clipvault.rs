@@ -79,7 +79,7 @@ fn ago(t: Option<i64>) -> String {
     }
 }
 
-fn one_line(s: &str, max: usize) -> String {
+pub(crate) fn one_line(s: &str, max: usize) -> String {
     let flat: String = s.split_whitespace().collect::<Vec<_>>().join(" ");
     if flat.chars().count() > max {
         flat.chars().take(max).collect::<String>() + "…"

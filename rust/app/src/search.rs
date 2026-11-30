@@ -2,7 +2,7 @@
 //! web. Special prefixes switch modes:
 //!   >cmd      run a command in PowerShell        kill name   end a process
 //! > ?words    search the web                     C:\path     browse folders (Tab completes)
-use crate::{actions, apps, audio, browser, calc, clipvault, content, files, history, icons, media, pins, preview, quick, scripts, settings, shellops, sysinfo, timers, winmgmt, wins};
+use crate::{actions, apps, audio, browser, calc, clipvault, content, files, history, icons, media, pins, preview, quick, scripts, settings, shellops, shots, sysinfo, timers, winmgmt, wins};
 use glint_core::query::Kind;
 use serde_json::{json, Value};
 use std::path::Path;
@@ -272,6 +272,9 @@ pub fn run(input: &str, filter: &str) -> Value {
     if let Some(rest) = q.strip_prefix("clip ").or_else(|| q.strip_prefix("cb ")).or_else(|| (filter == "clipboard").then_some(q)) {
         let items = strip(clipvault::search(rest, 60));
         return json!({"sections": [section("Clipboard history", items)], "ms": t.elapsed().as_millis() as u64, "live": true, "mode": "clip"});
+    }
+    if let Some(rest) = q.strip_prefix("shot ") {
+        return json!({"sections": [section("Screenshots by text", shots::search(rest, 60))], "ms": t.elapsed().as_millis() as u64, "live": true, "mode": "shots"});
     }
     if let Some(rest) = q.strip_prefix("biggest").filter(|r| r.is_empty() || r.starts_with(' ')) {
         return biggest(rest.trim(), t);

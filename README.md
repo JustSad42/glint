@@ -52,6 +52,7 @@ settings, a calculator and more, all in one box.
 | `biggest`, `biggest ~\Downloads` | What takes the space (folder sizes from the index; Tab looks inside) |
 | `tab youtube`, `bm recipes`, or just words | Open browser tabs (Enter switches to the tab), bookmarks and history from Chrome, Edge, Brave |
 | `dl`, `ss`, `downloads` | Latest download · latest screenshot (Enter copies the image) |
+| `shot refund` | Find screenshots by the text in them, read by [Screenshot Sorter](https://github.com/JustSad42/screenshot-sorter) (Enter copies the image) |
 | a script's name | Your own `.ps1/.bat/.py/.js` from the scripts folder, with arguments |
 
 **Keys:** Enter opens · Ctrl+Enter shows in folder · Shift+Enter runs as admin · → or Ctrl+K for all

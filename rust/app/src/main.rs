@@ -30,6 +30,7 @@ mod scripts;
 mod search;
 mod settings;
 mod shellops;
+mod shots;
 mod sysinfo;
 mod taskbar;
 mod timers;
